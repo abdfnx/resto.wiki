@@ -8,11 +8,11 @@
 - [github cli](https://github.com/abdfnx/resto/wiki/Install#github-cli)
 
 ## Resto UI
-* Send a request
-* Send a request with body
-* Authentication
-* Resto Panel
-* Save respone in file
+* [**Send a request**](https://github.com/abdfnx/resto/wiki/Resto-UI#send-a-request)
+* [**Send a request with body**](https://github.com/abdfnx/resto/wiki/Resto-UI#send-a-request-with-body)
+* [**Authentication**](https://github.com/abdfnx/resto/wiki/Resto-UI#authentication)
+* [**Resto Panel**](https://github.com/abdfnx/resto/wiki/Resto-UI#resto-panel)
+* [**Save respone in file**](https://github.com/abdfnx/resto/wiki/Resto-UI#save-respone-in-file)
 
 ## Resto CLI
 * `get`
