@@ -2,12 +2,10 @@
 
 > here you can find some resources
 
-## Install `resto`
-- from script
-  * shell
-  * powershell
-- go package manager
-- github cli
+## [Install `resto`](https://github.com/abdfnx/resto/wiki/Install)
+- [from script](https://github.com/abdfnx/resto/wiki/Install#using-script)
+- [go package manager](https://github.com/abdfnx/resto/wiki/Install#go-package-manager)
+- [github cli](https://github.com/abdfnx/resto/wiki/Install#github-cli)
 
 ## Resto UI
 * Send a request
