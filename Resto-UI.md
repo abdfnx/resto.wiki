@@ -1,5 +1,3 @@
-# Resto UI
-
 resto UI is what distinguishes this app, so let's get started
 
 ### Shortcuts
