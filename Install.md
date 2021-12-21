@@ -28,6 +28,18 @@ iwr -useb https://git.io/resto-win | iex
   gh extension install abdfnx/gh-resto
   ```
 
+### Via Docker
+
+  ```bash
+  docker run -it restohq/resto <CMD>
+  ```
+
+  > full container:
+
+  ```bash
+  docker run -it restohq/resto-full
+  ```
+
 ### Build from source
 
 1. Clone
@@ -59,5 +71,5 @@ sudo make install
 > powershell
 
 ```powershell
-& ./scripts/build.ps1
+& ./scripts/bfs.ps1
 ```
