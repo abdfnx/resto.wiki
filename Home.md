@@ -23,6 +23,6 @@
 * [`install`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#4-install-command)
 * [`patch`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#5-patch-command)
 * [`post`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#6-post-command)
-* [`put`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#8-run-command)
+* [`put`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#7-put-command)
 * [`delete`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#8-delete-command)
 * [`run`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#9-run-command)
