@@ -17,13 +17,12 @@
 * [**Save respone in file**](https://github.com/abdfnx/resto/wiki/Resto-UI#save-respone-in-file)
 
 ## Resto CLI
-* `get`
-* `post`
-* `put`
-* `patch`
-* `delete`
-* `head`
-* send a request and save it in a file
-* use resto editor
-* `install`
-* `run`
+* [`get`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#1-get-command)
+* [`get-latest`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#2-get-latest-command)
+* [`head`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#3-head-command)
+* [`install`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#4-install-command)
+* [`patch`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#5-patch-command)
+* [`post`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#6-post-command)
+* [`put`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#8-run-command)
+* [`delete`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#8-delete-command)
+* [`run`](https://github.com/abdfnx/resto/wiki/Resto-CLI-Commands#9-run-command)
