@@ -159,7 +159,33 @@ FLAGS
   -u, --username string       The username to use for basic authentication
 ```
 
-## 8. `run` command
+## 8. `delete` command
+
+#### Send a DELETE request to a given URL with a given body
+
+> example
+
+```bash
+resto delete https://api.apix.codes --content-type json --token TOKEN
+```
+```
+USAGE
+  resto delete <url> [flags]
+
+FLAGS
+  -b, --body string           The body of the request
+  -i, --body-stdin            Read the body from stdin
+  -c, --content-type string   The content type of the body
+  -e, --editor                Open the editor to edit the body
+  -H, --headers               Just show the response headers
+  -j, --just-body             Just show the response body
+  -p, --password string       The password to use for basic authentication
+  -s, --save string           Save the response to a file
+  -t, --token string          The bearer token to use for authentication
+  -u, --username string       The username to use for basic authentication
+```
+
+## 9. `run` command
 
 > Send a request via `Restofile`
 
