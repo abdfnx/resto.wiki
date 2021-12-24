@@ -11,6 +11,7 @@
 
 ## Resto UI
 * [**Send a request**](https://github.com/abdfnx/resto/wiki/Resto-UI#send-a-request)
+* [**Headers**](https://github.com/abdfnx/resto/wiki/Resto-UI#headers)
 * [**Send a request with body**](https://github.com/abdfnx/resto/wiki/Resto-UI#send-a-request-with-body)
 * [**Authentication**](https://github.com/abdfnx/resto/wiki/Resto-UI#authentication)
 * [**Resto Panel**](https://github.com/abdfnx/resto/wiki/Resto-UI#resto-panel)
