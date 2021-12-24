@@ -1,5 +1,3 @@
-### Resto CLI Commands
-
 **1. `resto get` command**
 
 #### Send a GET request to a URL.
