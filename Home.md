@@ -2,7 +2,7 @@
 
 > here you can find some resources
 
-## [Install `resto`](https://github.com/abdfnx/resto/wiki/Install)
+## Install `resto`
 - [from script](https://github.com/abdfnx/resto/wiki/Install#using-script)
 - [go package manager](https://github.com/abdfnx/resto/wiki/Install#go-package-manager)
 - [github cli](https://github.com/abdfnx/resto/wiki/Install#github-cli)
