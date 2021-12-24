@@ -111,7 +111,7 @@ FLAGS
   -u, --username string       The username to use for basic authentication
 ```
 
-## 5. `post` command
+## 6. `post` command
 
 #### Send a POST request to a given URL with a given body
 
@@ -133,7 +133,7 @@ resto post https://api.secman.dev/api/logins/13 --content-type json --token TOKE
 resto post http://localhost:3333/api/v1/hello -b "BODY" --save response.json
 ```
 
-## 6. `put` command
+## 7. `put` command
 
 #### Send a PUT request to a given URL with a given body.
 
@@ -159,7 +159,7 @@ FLAGS
   -u, --username string       The username to use for basic authentication
 ```
 
-## 7. `run` command
+## 8. `run` command
 
 > Send a request via `Restofile`
 
