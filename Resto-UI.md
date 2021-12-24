@@ -2,10 +2,10 @@ resto UI is what distinguishes this app, so let's get started
 
 ### Shortcuts
 
-- `Ctrl+P`: Open Resto Panel
-- `Ctrl+H`: Open Help Guide
-- `Ctrl+S`: Save Request Body
-- `Ctrl+Q`: Quit
+- <kbd>Ctrl+P</kbd>: **Open Resto Panel**
+- <kbd>Ctrl+H</kbd>: **Open Help Guide**
+- <kbd>Ctrl+S</kbd>: **Save Request Body**
+- <kbd>Ctrl+Q</kbd>: **Quit**
 
 ## Send a request
 
