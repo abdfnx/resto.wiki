@@ -11,6 +11,12 @@ resto UI is what distinguishes this app, so let's get started
 
 ![demo](https://user-images.githubusercontent.com/64256993/145669325-d9f122d9-c562-417f-a223-a7f2b1c49adb.gif)
 
+## Headers
+
+from `v0.1.4` release and above, headers are supported
+
+![headers](https://user-images.githubusercontent.com/64256993/147352312-11c6edae-abd2-4a19-b92a-00d33fab5637.gif)
+
 ## Send a request with body
 
 > To Save Body press `Ctrl+S`
@@ -30,9 +36,3 @@ resto UI is what distinguishes this app, so let's get started
 ## Save respone in file
 
 ![save](https://user-images.githubusercontent.com/64256993/145723659-8f365081-0946-452e-b076-0c2cce9d3a19.gif)
-
-## Headers
-
-from `v0.1.4` release and above, headers are supported
-
-![headers](https://user-images.githubusercontent.com/64256993/147352312-11c6edae-abd2-4a19-b92a-00d33fab5637.gif)
