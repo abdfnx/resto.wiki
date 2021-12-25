@@ -197,7 +197,13 @@ FLAGS
 
 ## 9. `run` command
 
-> Send a request via `Restofile`
+#### Send a request via `Restofile`
+
+> demo
+
+![run](https://user-images.githubusercontent.com/64256993/147034869-4d1120fa-9611-4f55-84e5-4071791ce692.gif)
+
+> example
 
 ```bash
 resto run
