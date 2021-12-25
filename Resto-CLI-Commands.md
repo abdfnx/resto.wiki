@@ -70,6 +70,16 @@ FLAGS
 
 #### Install binary app from script URL and run it.
 
+this command is alternative to 
+
+1. `curl -sL URL | bash`
+2. `sh -c "$(wget -O- URL)"`
+3. `sh -c "$(fetch -o - URL"`
+
+> demo
+
+![install](https://user-images.githubusercontent.com/64256993/147379317-83a06818-36ec-431a-8e7f-dfd09c6665fb.gif)
+
 > example
 
 ```bash
